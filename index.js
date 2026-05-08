@@ -4,7 +4,7 @@ const app = express();
 
 const PORT = process.env.PORT || 3000;
 
-const LOGIN = 'your_login';
+const LOGIN = 'ilyachern';
 
 // текущая дата DDMMYY
 function getCurrentDate() {
